@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://kxaf4j3xfmv2"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_wah1n"]
+[ext_resource type="Texture2D" uid="uid://lfmebismi1w0" path="res://Assets/Units/Enemies/Fire_Demon.png" id="2_wah1n"]
+
+[resource]
+script = ExtResource("1_wah1n")
+texture = ExtResource("2_wah1n")
+hp = 300
+attack = 50
+defense = 0
+speed = 3
+combat_value = 10
+skill_power = 100
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

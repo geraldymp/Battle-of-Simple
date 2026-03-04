@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=4 format=3 uid="uid://di4oa61pni0we"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_algxj"]
+[ext_resource type="Texture2D" uid="uid://ddf7j45mqpv35" path="res://Assets/Units/Heroes/LongBow.png" id="2_30wwr"]
+[ext_resource type="Resource" uid="uid://budu7iyfw5hq7" path="res://Resources/Heroes/Lv3/Gunner.tres" id="2_q6bp6"]
+
+[resource]
+script = ExtResource("1_algxj")
+name = "Long Bow"
+texture = ExtResource("2_30wwr")
+attack = 25
+defense = 0
+speed = 15
+skill_type = 1
+skill_power = 100
+hero_level = 2
+evolution_options = Array[ExtResource("1_algxj")]([ExtResource("2_q6bp6")])
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

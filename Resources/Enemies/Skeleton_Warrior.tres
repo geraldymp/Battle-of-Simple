@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://dnd1jg401bg3r"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_5v2g4"]
+[ext_resource type="Texture2D" uid="uid://dhd2swbssnrta" path="res://Assets/Units/Enemies/Skeleton_Warrior.png" id="2_5v2g4"]
+
+[resource]
+script = ExtResource("1_5v2g4")
+texture = ExtResource("2_5v2g4")
+hp = 120
+attack = 30
+defense = 0
+speed = 3
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

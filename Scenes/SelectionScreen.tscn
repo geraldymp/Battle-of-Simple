@@ -1,0 +1,156 @@
+[gd_scene load_steps=4 format=3 uid="uid://dlwa8osr1grdc"]
+
+[ext_resource type="Script" uid="uid://2t5kbxkxvt87" path="res://Scenes/SelectionScreen.gd" id="1_3s0tf"]
+[ext_resource type="Texture2D" uid="uid://t38kca0dywun" path="res://Assets/frame.png" id="2_2yupe"]
+[ext_resource type="Texture2D" uid="uid://b6p2rtet38j2g" path="res://icon.svg" id="2_kfpgr"]
+
+[node name="SelectionScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 2.0
+offset_right = 2.0
+script = ExtResource("1_3s0tf")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(27.549692, 48.550526)
+color = Color(0.31937835, 0.2122635, 0.090199076, 1)
+
+[node name="BenchContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 221.0
+offset_top = 1761.0
+offset_right = 877.0
+offset_bottom = 1889.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="Bench_1" type="TextureButton" parent="BenchContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+texture_normal = ExtResource("2_2yupe")
+
+[node name="Bench_2" type="TextureButton" parent="BenchContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_2yupe")
+
+[node name="Bench_3" type="TextureButton" parent="BenchContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_2yupe")
+
+[node name="Bench_4" type="TextureButton" parent="BenchContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_2yupe")
+
+[node name="Bench_5" type="TextureButton" parent="BenchContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_2yupe")
+
+[node name="PlayerGrid" type="Node2D" parent="."]
+
+[node name="D1" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(222, 1110)
+
+[node name="Button" type="Button" parent="PlayerGrid/D1"]
+offset_right = 64.0
+offset_bottom = 64.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="D2" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(444, 1110)
+
+[node name="Button" type="Button" parent="PlayerGrid/D2"]
+offset_right = 64.0
+offset_bottom = 64.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="D3" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(666, 1110)
+
+[node name="Button" type="Button" parent="PlayerGrid/D3"]
+offset_right = 64.0
+offset_bottom = 64.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="E1" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(222, 1332)
+
+[node name="Button" type="Button" parent="PlayerGrid/E1"]
+offset_right = 64.0
+offset_bottom = 64.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="E2" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(444, 1332)
+
+[node name="Button" type="Button" parent="PlayerGrid/E2"]
+offset_right = 64.0
+offset_bottom = 64.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="E3" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(666, 1332)
+
+[node name="Button" type="Button" parent="PlayerGrid/E3"]
+offset_right = 136.0
+offset_bottom = 136.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="F1" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(222, 1554)
+
+[node name="Button" type="Button" parent="PlayerGrid/F1"]
+offset_right = 8.0
+offset_bottom = 8.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="F2" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(444, 1554)
+
+[node name="Button" type="Button" parent="PlayerGrid/F2"]
+offset_right = 8.0
+offset_bottom = 8.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="F3" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(666, 1554)
+
+[node name="Button" type="Button" parent="PlayerGrid/F3"]
+offset_right = 136.0
+offset_bottom = 136.0
+icon = ExtResource("2_kfpgr")
+flat = true
+
+[node name="FightButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 449.0
+offset_top = 607.0
+offset_right = 508.0
+offset_bottom = 638.0
+scale = Vector2(3, 3)
+text = "FIGHT!"
+
+[node name="CounterLabel" type="Label" parent="."]
+layout_mode = 0
+offset_top = 6.0
+offset_right = 89.0
+offset_bottom = 29.0
+scale = Vector2(3, 3.021)
+text = "Heroes: 5/5"
+
+[connection signal="pressed" from="FightButton" to="." method="_on_fight_button_pressed"]

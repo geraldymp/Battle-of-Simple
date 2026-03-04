@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://budu7iyfw5hq7"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_tur1b"]
+[ext_resource type="Texture2D" uid="uid://bqwijnxhmah6n" path="res://Assets/Units/Heroes/Gunner.png" id="2_uusfa"]
+
+[resource]
+script = ExtResource("1_tur1b")
+name = "Gunner"
+texture = ExtResource("2_uusfa")
+hp = 120
+attack = 50
+defense = 0
+skill_type = 1
+skill_power = 125
+hero_level = 3
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

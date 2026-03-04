@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://cubkxbl21kod"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_34gl4"]
+[ext_resource type="Texture2D" uid="uid://7503qls6vlip" path="res://Assets/Units/Enemies/Slime.png" id="2_34gl4"]
+
+[resource]
+script = ExtResource("1_34gl4")
+texture = ExtResource("2_34gl4")
+hp = 150
+defense = 0
+speed = 2
+skill_type = 1
+skill_power = 20
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

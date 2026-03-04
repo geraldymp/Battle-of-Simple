@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=4 format=3 uid="uid://clsx1epaki4ai"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_7e2on"]
+[ext_resource type="Texture2D" uid="uid://batyog88eu47q" path="res://Assets/Units/Heroes/Green_Archer.png" id="2_as1xh"]
+[ext_resource type="Resource" uid="uid://di4oa61pni0we" path="res://Resources/Heroes/Lv2/Long_Bow.tres" id="2_evmgt"]
+
+[resource]
+script = ExtResource("1_7e2on")
+name = "Archer"
+texture = ExtResource("2_as1xh")
+attack = 25
+defense = 0
+skill_type = 1
+skill_power = 25
+evolution_options = Array[ExtResource("1_7e2on")]([ExtResource("2_evmgt")])
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

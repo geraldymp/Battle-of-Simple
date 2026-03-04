@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=4 format=3 uid="uid://bb1pb3873yjwk"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_4yin1"]
+[ext_resource type="Texture2D" uid="uid://c76o4lfxk33fx" path="res://Assets/Units/Heroes/Pink_Knight.png" id="2_4yin1"]
+[ext_resource type="Resource" uid="uid://dogjw7gq63ocw" path="res://Resources/Heroes/Lv3/Dark_Knight.tres" id="2_egbvb"]
+
+[resource]
+script = ExtResource("1_4yin1")
+name = "Pink Knight"
+texture = ExtResource("2_4yin1")
+hp = 180
+defense = 0
+skill_power = 75
+hero_level = 2
+evolution_options = Array[ExtResource("1_4yin1")]([ExtResource("2_egbvb")])
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

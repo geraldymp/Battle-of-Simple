@@ -1,0 +1,89 @@
+[gd_scene load_steps=9 format=3 uid="uid://7rlggy6rt8e5"]
+
+[ext_resource type="Script" uid="uid://dd7kksduqid7d" path="res://Scripts/BattleManager.gd" id="1_wx2gs"]
+[ext_resource type="PackedScene" uid="uid://crdw1m1i5nuvv" path="res://Scenes/Unit.tscn" id="2_7bf27"]
+[ext_resource type="Script" uid="uid://dwhf3f0d2bryc" path="res://Scripts/EnemyGenerator.gd" id="3_jsdwj"]
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="4_871j2"]
+[ext_resource type="Resource" uid="uid://cubkxbl21kod" path="res://Resources/Enemies/Slime.tres" id="5_lre6o"]
+[ext_resource type="Resource" uid="uid://dnd1jg401bg3r" path="res://Resources/Enemies/Skeleton_Warrior.tres" id="6_o5bgp"]
+[ext_resource type="Resource" uid="uid://ct6qv0btn4xk6" path="res://Resources/Enemies/Grey_Ghost.tres" id="7_lre6o"]
+[ext_resource type="Resource" uid="uid://kxaf4j3xfmv2" path="res://Resources/Enemies/Fire_Demon.tres" id="8_o5bgp"]
+
+[node name="Battlefield" type="Node2D"]
+
+[node name="CurrentStage" type="Label" parent="."]
+offset_left = 444.0
+offset_right = 505.0
+offset_bottom = 23.0
+
+[node name="EnemyGrid" type="Node2D" parent="."]
+
+[node name="A1" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(222, 222)
+
+[node name="A2" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(444, 222)
+
+[node name="A3" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(666, 222)
+
+[node name="B1" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(222, 444)
+
+[node name="B2" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(444, 444)
+
+[node name="B3" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(666, 444)
+
+[node name="C1" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(222, 666)
+
+[node name="C2" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(444, 666)
+
+[node name="C3" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(666, 666)
+
+[node name="PlayerGrid" type="Node2D" parent="."]
+
+[node name="D1" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(222, 1110)
+
+[node name="D2" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(444, 1110)
+
+[node name="D3" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(666, 1110)
+
+[node name="E1" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(222, 1332)
+
+[node name="E2" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(444, 1332)
+
+[node name="E3" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(666, 1332)
+
+[node name="F1" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(222, 1554)
+
+[node name="F2" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(444, 1554)
+
+[node name="F3" type="Marker2D" parent="PlayerGrid"]
+position = Vector2(666, 1554)
+
+[node name="BattleManager" type="Node2D" parent="." node_paths=PackedStringArray("player_slots", "enemy_slots", "current_stage")]
+scale = Vector2(4.6000004, 1)
+script = ExtResource("1_wx2gs")
+player_slots = NodePath("../PlayerGrid")
+enemy_slots = NodePath("../EnemyGrid")
+unit_scene = ExtResource("2_7bf27")
+current_stage = NodePath("../CurrentStage")
+
+[node name="EnemyGenerator" type="Node" parent="."]
+script = ExtResource("3_jsdwj")
+easy_enemies = Array[ExtResource("4_871j2")]([ExtResource("5_lre6o"), ExtResource("6_o5bgp")])
+medium_enemies = Array[ExtResource("4_871j2")]([ExtResource("7_lre6o")])
+boss_enemies = Array[ExtResource("4_871j2")]([ExtResource("8_o5bgp")])

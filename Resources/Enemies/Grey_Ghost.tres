@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://ct6qv0btn4xk6"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_m23wt"]
+[ext_resource type="Texture2D" uid="uid://ct6owng86qw5c" path="res://Assets/Units/Enemies/Grey_Ghost.png" id="2_m23wt"]
+
+[resource]
+script = ExtResource("1_m23wt")
+texture = ExtResource("2_m23wt")
+hp = 150
+attack = 50
+defense = 0
+speed = 2
+combat_value = 2
+skill_power = 100
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

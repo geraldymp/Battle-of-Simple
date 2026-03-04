@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=4 format=3 uid="uid://7ydxs2v6fmk4"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_rb0a6"]
+[ext_resource type="Resource" uid="uid://6xfxplee1wk" path="res://Resources/Heroes/Lv2/Wizard.tres" id="2_512ox"]
+[ext_resource type="Texture2D" uid="uid://1x2k8vtycd2e" path="res://Assets/Units/Heroes/Blue_Mage.png" id="2_uerce"]
+
+[resource]
+script = ExtResource("1_rb0a6")
+name = "Mage"
+texture = ExtResource("2_uerce")
+hp = 80
+attack = 30
+defense = 0
+speed = 5
+skill_power = 60
+evolution_options = Array[ExtResource("1_rb0a6")]([ExtResource("2_512ox")])
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

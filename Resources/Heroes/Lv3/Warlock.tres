@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://guaaxpqpipjc"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_3o1hk"]
+[ext_resource type="Texture2D" uid="uid://c8hph7hr64y27" path="res://Assets/Units/Heroes/Warlock.png" id="2_3o1hk"]
+
+[resource]
+script = ExtResource("1_3o1hk")
+name = "Warlock"
+texture = ExtResource("2_3o1hk")
+attack = 30
+defense = 0
+skill_power = 500
+hero_level = 3
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

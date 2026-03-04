@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://dogjw7gq63ocw"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_tnv7o"]
+[ext_resource type="Texture2D" uid="uid://drs05q2rp2vu8" path="res://Assets/Units/Heroes/Dark_Knight.png" id="2_tnv7o"]
+
+[resource]
+script = ExtResource("1_tnv7o")
+name = "Dark Knight"
+texture = ExtResource("2_tnv7o")
+hp = 200
+attack = 50
+defense = 0
+skill_power = 125
+hero_level = 3
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3 uid="uid://crdw1m1i5nuvv"]
+
+[ext_resource type="Script" uid="uid://bstc7e1inf5j7" path="res://Scripts/Unit.gd" id="1_lymsv"]
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="2_k67iv"]
+[ext_resource type="Texture2D" uid="uid://b6p2rtet38j2g" path="res://icon.svg" id="3_k67iv"]
+
+[sub_resource type="Resource" id="Resource_8mmvs"]
+script = ExtResource("2_k67iv")
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k67iv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8mmvs"]
+bg_color = Color(0.41879004, 0.39082086, 0.80757797, 1)
+
+[node name="Unit" type="Node2D" groups=["units"]]
+script = ExtResource("1_lymsv")
+data = SubResource("Resource_8mmvs")
+
+[node name="HPLabel" type="Label" parent="."]
+offset_left = -30.0
+offset_top = -93.0
+offset_right = 32.0
+offset_bottom = -70.0
+text = "100/100"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("3_k67iv")
+
+[node name="ManaBar" type="ProgressBar" parent="."]
+offset_left = -52.0
+offset_top = 69.0
+offset_right = 55.0
+offset_bottom = 78.0
+theme_override_styles/background = SubResource("StyleBoxFlat_k67iv")
+theme_override_styles/fill = SubResource("StyleBoxFlat_8mmvs")
+show_percentage = false

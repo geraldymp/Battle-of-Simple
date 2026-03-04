@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=4 format=3 uid="uid://bfecrvadagp7n"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_bft5c"]
+[ext_resource type="Resource" uid="uid://daupbmns33pb5" path="res://Resources/Heroes/Lv3/Paladin.tres" id="2_2c1it"]
+[ext_resource type="Texture2D" uid="uid://b5sorqx7lonww" path="res://Assets/Units/Heroes/Guardian.png" id="2_bft5c"]
+
+[resource]
+script = ExtResource("1_bft5c")
+name = "Guardian"
+texture = ExtResource("2_bft5c")
+hp = 200
+defense = 0
+skill_power = 75
+hero_level = 2
+evolution_options = Array[ExtResource("1_bft5c")]([ExtResource("2_2c1it")])
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

@@ -1,8 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://dlwa8osr1grdc"]
+[gd_scene load_steps=3 format=3 uid="uid://dlwa8osr1grdc"]
 
 [ext_resource type="Script" uid="uid://2t5kbxkxvt87" path="res://Scenes/SelectionScreen.gd" id="1_3s0tf"]
 [ext_resource type="Texture2D" uid="uid://t38kca0dywun" path="res://Assets/frame.png" id="2_2yupe"]
-[ext_resource type="Texture2D" uid="uid://b6p2rtet38j2g" path="res://icon.svg" id="2_kfpgr"]
 
 [node name="SelectionScreen" type="Control"]
 layout_mode = 3
@@ -24,12 +23,13 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 221.0
-offset_top = 1761.0
-offset_right = 877.0
-offset_bottom = 1889.0
+offset_left = 158.0
+offset_top = 1728.0
+offset_right = 814.0
+offset_bottom = 1856.0
 grow_horizontal = 2
 grow_vertical = 0
+scale = Vector2(1.2294481, 1.0974197)
 alignment = 1
 
 [node name="Bench_1" type="TextureButton" parent="BenchContainer"]
@@ -54,86 +54,168 @@ layout_mode = 2
 texture_normal = ExtResource("2_2yupe")
 
 [node name="PlayerGrid" type="Node2D" parent="."]
+position = Vector2(-2, 0)
 
 [node name="D1" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(222, 1110)
+position = Vector2(298, 874)
 
 [node name="Button" type="Button" parent="PlayerGrid/D1"]
-offset_right = 64.0
-offset_bottom = 64.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="D2" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(444, 1110)
+position = Vector2(554, 874)
 
 [node name="Button" type="Button" parent="PlayerGrid/D2"]
-offset_right = 64.0
-offset_bottom = 64.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="D3" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(666, 1110)
+position = Vector2(810, 874)
 
 [node name="Button" type="Button" parent="PlayerGrid/D3"]
-offset_right = 64.0
-offset_bottom = 64.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="E1" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(222, 1332)
+position = Vector2(298, 1130)
 
 [node name="Button" type="Button" parent="PlayerGrid/E1"]
-offset_right = 64.0
-offset_bottom = 64.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="E2" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(444, 1332)
+position = Vector2(554, 1130)
 
 [node name="Button" type="Button" parent="PlayerGrid/E2"]
-offset_right = 64.0
-offset_bottom = 64.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="E3" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(666, 1332)
+position = Vector2(810, 1130)
 
 [node name="Button" type="Button" parent="PlayerGrid/E3"]
-offset_right = 136.0
-offset_bottom = 136.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="F1" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(222, 1554)
+position = Vector2(298, 1386)
 
 [node name="Button" type="Button" parent="PlayerGrid/F1"]
-offset_right = 8.0
-offset_bottom = 8.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="F2" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(444, 1554)
+position = Vector2(554, 1386)
 
 [node name="Button" type="Button" parent="PlayerGrid/F2"]
-offset_right = 8.0
-offset_bottom = 8.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="F3" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(666, 1554)
+position = Vector2(810, 1386)
 
 [node name="Button" type="Button" parent="PlayerGrid/F3"]
-offset_right = 136.0
-offset_bottom = 136.0
-icon = ExtResource("2_kfpgr")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="FightButton" type="Button" parent="."]

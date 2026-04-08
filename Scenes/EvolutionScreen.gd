@@ -9,10 +9,16 @@ func _ready():
 func setup_evolution_choices():
 	# 1. Find all heroes who CAN evolve
 	var candidates = []
+	var heroes_lowest_level: int = 9
 	for slot in PlayerTeam.team_setup.keys():
 		var data = PlayerTeam.team_setup[slot]
 		# Only include if they have options and aren't at the end of the line
-		if data.evolution_options.size() > 0:
+		if data.hero_level < heroes_lowest_level:
+			heroes_lowest_level = data.hero_level
+	
+	for slot in PlayerTeam.team_setup.keys():
+		var data = PlayerTeam.team_setup[slot]
+		if data.hero_level == heroes_lowest_level and data.evolution_options.size() > 0:
 			candidates.append({"slot": slot, "data": data})
 	
 	# 2. Shuffle to make it random

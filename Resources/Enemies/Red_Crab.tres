@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://3hoh4rl71iuu"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_lyter"]
+[ext_resource type="Texture2D" uid="uid://sryqj3hcekvi" path="res://Assets/Units/Enemies/Red_Crab.png" id="2_lyter"]
+
+[resource]
+script = ExtResource("1_lyter")
+texture = ExtResource("2_lyter")
+hp = 120
+attack = 35
+defense = 0
+speed = 3
+skill_type = 1
+skill_power = 20
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

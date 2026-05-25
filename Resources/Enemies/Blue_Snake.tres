@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=3 format=3 uid="uid://c8aofbo7e5rro"]
+
+[ext_resource type="Script" uid="uid://cd5tdhda4i68m" path="res://Scripts/CharacterData.gd" id="1_qh6sk"]
+[ext_resource type="Texture2D" uid="uid://b8ji5oynbtlsc" path="res://Assets/Units/Enemies/Blue_Snake.png" id="2_mxfie"]
+
+[resource]
+script = ExtResource("1_qh6sk")
+texture = ExtResource("2_mxfie")
+metadata/_custom_type_script = "uid://cd5tdhda4i68m"

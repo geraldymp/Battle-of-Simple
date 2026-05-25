@@ -54,10 +54,10 @@ layout_mode = 2
 texture_normal = ExtResource("2_2yupe")
 
 [node name="PlayerGrid" type="Node2D" parent="."]
-position = Vector2(-2, 0)
+position = Vector2(62, 1024)
 
 [node name="D1" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(298, 874)
+position = Vector2(256, 64)
 
 [node name="Button" type="Button" parent="PlayerGrid/D1"]
 anchors_preset = 8
@@ -75,7 +75,7 @@ icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="D2" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(554, 874)
+position = Vector2(512, 64)
 
 [node name="Button" type="Button" parent="PlayerGrid/D2"]
 anchors_preset = 8
@@ -93,7 +93,7 @@ icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="D3" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(810, 874)
+position = Vector2(768, 64)
 
 [node name="Button" type="Button" parent="PlayerGrid/D3"]
 anchors_preset = 8
@@ -111,7 +111,7 @@ icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="E1" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(298, 1130)
+position = Vector2(256, 288)
 
 [node name="Button" type="Button" parent="PlayerGrid/E1"]
 anchors_preset = 8
@@ -129,7 +129,7 @@ icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="E2" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(554, 1130)
+position = Vector2(512, 288)
 
 [node name="Button" type="Button" parent="PlayerGrid/E2"]
 anchors_preset = 8
@@ -147,7 +147,7 @@ icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="E3" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(810, 1130)
+position = Vector2(768, 288)
 
 [node name="Button" type="Button" parent="PlayerGrid/E3"]
 anchors_preset = 8
@@ -165,7 +165,7 @@ icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="F1" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(298, 1386)
+position = Vector2(256, 512)
 
 [node name="Button" type="Button" parent="PlayerGrid/F1"]
 anchors_preset = 8
@@ -183,7 +183,7 @@ icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="F2" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(554, 1386)
+position = Vector2(512, 512)
 
 [node name="Button" type="Button" parent="PlayerGrid/F2"]
 anchors_preset = 8
@@ -201,7 +201,7 @@ icon = ExtResource("2_2yupe")
 flat = true
 
 [node name="F3" type="Marker2D" parent="PlayerGrid"]
-position = Vector2(810, 1386)
+position = Vector2(768, 512)
 
 [node name="Button" type="Button" parent="PlayerGrid/F3"]
 anchors_preset = 8
@@ -220,10 +220,10 @@ flat = true
 
 [node name="FightButton" type="Button" parent="."]
 layout_mode = 0
-offset_left = 449.0
-offset_top = 607.0
-offset_right = 508.0
-offset_bottom = 638.0
+offset_left = 478.0
+offset_top = 847.00006
+offset_right = 537.0
+offset_bottom = 878.00006
 scale = Vector2(3, 3)
 text = "FIGHT!"
 
@@ -234,5 +234,35 @@ offset_right = 89.0
 offset_bottom = 29.0
 scale = Vector2(3, 3.021)
 text = "Heroes: 5/5"
+
+[node name="EnemyGrid" type="Node2D" parent="."]
+position = Vector2(62, 160)
+
+[node name="A1" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(253, 138)
+
+[node name="A2" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(509, 138)
+
+[node name="A3" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(765, 138)
+
+[node name="A4" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(253, 354)
+
+[node name="A7" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(509, 354)
+
+[node name="A5" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(765, 354)
+
+[node name="A6" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(255, 554)
+
+[node name="A8" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(511, 554)
+
+[node name="A9" type="Marker2D" parent="EnemyGrid"]
+position = Vector2(767, 554)
 
 [connection signal="pressed" from="FightButton" to="." method="_on_fight_button_pressed"]

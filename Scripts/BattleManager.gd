@@ -8,7 +8,6 @@ extends Node
 
 @onready var enemy_generator = $"../EnemyGenerator"
 
-
 # Game State
 var is_battle_active: bool = false
 
